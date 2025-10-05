@@ -1,5 +1,7 @@
 # SnapNote 📸
 
+Ever wanted to quickly edit screenshots as you take them? **SnapNote** makes it happen! 
+
 A powerful, lightweight screenshot and annotation tool for Windows built with PyQt5. Perfect for quick screenshots, image editing, and visual communication.
 
 ![SnapNote Demo](https://img.shields.io/badge/Platform-Windows%2010+-blue) ![Python](https://img.shields.io/badge/Python-3.9+-green) ![PyQt5](https://img.shields.io/badge/PyQt5-5.15+-orange)
