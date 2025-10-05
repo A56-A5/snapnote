@@ -1,4 +1,4 @@
-# SnapNote 📸
+# SnapNote 
 
 Ever wanted to quickly edit screenshots as you take them? **SnapNote** makes it happen! 
 
@@ -6,33 +6,33 @@ A powerful, lightweight screenshot and annotation tool for Windows built with Py
 
 ![SnapNote Demo](https://img.shields.io/badge/Platform-Windows%2010+-blue) ![Python](https://img.shields.io/badge/Python-3.9+-green) ![PyQt5](https://img.shields.io/badge/PyQt5-5.15+-orange)
 
-## ✨ Features
+##  Features
 
-### 🖼️ Screenshot Capture
+###  Screenshot Capture
 - **Global hotkey**: Press `Alt+Shift+S` from anywhere to start capturing
 - **Region selection**: Drag to select any area of your screen
 - **Instant editing**: Automatically opens the fullscreen editor
 
-### 🎨 Advanced Editor
+###  Advanced Editor
 - **Fullscreen workspace**: Maximum editing area with centered, non-movable canvas
 - **Professional tools**:
-  - ✏️ **Freehand drawing** with customizable pen color and width
-  - 📝 **Text annotations** with font and color customization
-  - 🖼️ **Image layers** via drag & drop or file browser
-  - ✂️ **Crop tool** with rubber-band selection
-  - 🔄 **Transform tool** with resize handles for selected items
+  -  **Freehand drawing** with customizable pen color and width
+  -  **Text annotations** with font and color customization
+  -  **Image layers** via drag & drop or file browser
+  -  **Crop tool** with rubber-band selection
+  -  **Transform tool** with resize handles for selected items
 
-### 🎯 Smart Layer System
+###  Smart Layer System
 - **Intelligent Z-ordering**: Text and drawings appear on top of images
 - **Layer management**: Bring to front / Send to back controls
 - **Non-destructive editing**: Canvas remains fixed while overlays are editable
 
-### 💾 Export Options
+###  Export Options
 - **Copy to clipboard**: `Ctrl+C` for instant sharing
 - **Save to file**: `Ctrl+S` with PNG/JPEG support
 - **Canvas-only export**: Only captures the canvas area, not the entire scene
 
-### ⌨️ Keyboard Shortcuts
+### ⌨ Keyboard Shortcuts
 - `Alt+Shift+S` - Start screenshot capture
 - `Ctrl+C` - Copy to clipboard
 - `Ctrl+S` - Save to file
@@ -41,7 +41,7 @@ A powerful, lightweight screenshot and annotation tool for Windows built with Py
 - `Ctrl+Y` - Redo
 - `Escape` - Cancel current tool
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Windows 10 or later
@@ -136,17 +136,6 @@ snapnote/
 └── README.md          # This file
 ```
 
-## 🤝 Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. **Fork the repository**
-2. **Create a feature branch**: `git checkout -b feature-name`
-3. **Make your changes** and test thoroughly
-4. **Commit your changes**: `git commit -m 'Add some feature'`
-5. **Push to the branch**: `git push origin feature-name`
-6. **Submit a pull request**
-
 ### Development Setup
 ```bash
 # Install development dependencies
@@ -165,13 +154,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Built with [PyQt5](https://www.riverbankcomputing.com/software/pyqt/)
 - Icons from [Icons8](https://icons8.com/)
 - Inspired by modern screenshot tools like Snagit and Lightshot
-
-## 📞 Support
-
-- **Issues**: Report bugs and request features on [GitHub Issues](https://github.com/yourusername/snapnote/issues)
-- **Discussions**: Join the conversation on [GitHub Discussions](https://github.com/yourusername/snapnote/discussions)
-
----
 
 **Made with ❤️ for Windows users who need fast, powerful screenshot editing**
 
